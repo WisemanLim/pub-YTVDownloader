@@ -11,8 +11,7 @@ from pytube import Playlist
 from pytube import Channel
 import os, shutil
 import mp4Tomp3 as convertor
-import ssl
-ssl._create_default_https_context = ssl._create_unverified_context
+# 인증서 오류(CERTIFICATE_VERIFY_FAILED) 발생 시 검증을 끄지 말고 OS/Python 인증서를 설치할 것(macOS : Install Certificates.command)
 
 def checkDirectory(target):
     if (target == ""): return

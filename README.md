@@ -111,7 +111,7 @@ Are you want to convert mp4 to mp3(y/[N]) : y
 ## 문제 해결
 
 ### SSL 인증서 오류
-코드에서 SSL 검증을 비활성화하고 있습니다. 프로덕션 환경에서는 적절한 인증서 관리를 권장합니다.
+SSL 검증은 항상 활성화되어 있습니다. `CERTIFICATE_VERIFY_FAILED` 오류가 발생하면 검증을 끄지 말고 인증서를 설치하세요(macOS python.org 배포판: `Install Certificates.command` 실행).
 
 ### pytube 오류
 YouTube API 변경으로 인해 pytube가 작동하지 않을 수 있습니다. 최신 버전으로 업데이트하거나 대체 라이브러리를 사용하세요.
